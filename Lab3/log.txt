@@ -1,0 +1,5 @@
+INFO User logged in
+ERROR Failed to connect to database
+INFO Request processed
+ERROR Timeout while accessing service
+INFO User logged out

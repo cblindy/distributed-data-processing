@@ -1,0 +1,8 @@
+{
+  "sensor_id": "sensor_0421",
+  "sensor_type": "temperature",
+  "value": 87.4,
+  "location": "factory-floor",
+  "timestamp": "2025-12-28T18:21:03.123Z",
+  "status": "anomaly"
+}
